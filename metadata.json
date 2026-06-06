@@ -1,0 +1,6 @@
+{
+  "name": "Atharav Muley Clinical Portfolio",
+  "description": "AI-powered clinical dossier showcasing Atharav Arun Muley's B.Pharm degree, clinical research coordinates, pharmacovigilance reports, and medical writings, with an integrated real-time clinician assistant chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
